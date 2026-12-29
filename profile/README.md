@@ -1,7 +1,7 @@
 # Studium Autopilot
 
-Die App fürs Studium an der Universität Tübingen — mit Modulhandbüchern und Prüfungsordnungen für über 50 Studiengänge
-aus 16 Fachbereichen (Bachelor, Master, Lehramt, Nebenfach) sowie Unterstützung für alle weiteren Studiengänge der Uni
+Die App fürs Studium an der Universität Tübingen — mit Modulhandbüchern und Prüfungsordnungen für über 100 Studiengänge
+(Bachelor, Master, Lehramt, Nebenfach) sowie Unterstützung für alle weiteren Studiengänge der Uni
 Tübingen: Unterlagen aus ILIAS, Fristen, Prüfungen und Stundenplan, Noten und ECTS, Karteikarten, Mensa und Uni-Mail an
 einem Ort.
 
@@ -19,7 +19,7 @@ Kein offizielles Angebot der Universität Tübingen.
 
 ---
 
-**English:** The study app for the University of Tübingen — bundling 50+ programmes across 16 departments (plus every
+**English:** The study app for the University of Tübingen — bundling more than 100 programmes (plus every
 other Tübingen programme) on iPhone, iPad, Mac and Windows, with Android built from the same TypeScript codebase. With
 the university login it brings ILIAS course files, the Alma timetable, deadlines, exams, grades, flashcards, Mensa menus
 and university mail into one place; public dates come from an hourly AI-assisted pipeline whose results are checked and
